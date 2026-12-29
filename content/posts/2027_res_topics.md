@@ -1,5 +1,5 @@
 ---
-title: "2027 trend"
+title: "2027 AI/ML Research Trend"
 date: 29-12-2026
 slug: 2027-ai-trend
 summary: Trending topics from observing NeurIPS/ICML/ICLR 2026 talks and X/rednote posts
@@ -20,7 +20,7 @@ After the first wave of long-thinking reasoning models, researchers are now lase
 **4. Continual Learning, Memory, and "Harness" Design**
 Static models with giant context windows are hitting their limits. There’s a big push into **persistent memory and self-evolving agents**—treating skills and memory as evolving external states, compressing KV caches, and enabling computer-use agents to continually adapt to new environments without catastrophic forgetting. On X and in industry debriefs, this ties into the "agent-harness bitter lesson": debating how much orchestration to hardcode into agent scaffolds versus training directly into the model.
 
-**5. Physical AI and Vision-Language-Action (VLA) Models**
+**5. Physical AI, World Models/JEPA, and Vision-Language-Action (VLA) Models**
 Closely paired with world models, robotics and embodied AI are drawing billions in investment and a wave of research on unified vision-motion models and continual skill learning in VLAs. Expect a lot of narrow factory deployments in 2027—alongside plenty of skepticism on X about separating genuine autonomy from slick, preprogrammed demos.
 
 **6. Agent Security and Meta-Evaluation**
